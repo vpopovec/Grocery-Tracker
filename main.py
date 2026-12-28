@@ -135,6 +135,7 @@ Output only a JSON object matching this structure:
         completion = client_openrouter.beta.chat.completions.parse(
             # Use the specific Qwen 2.5 VL 72B model for high accuracy
             model= "google/gemini-3.1-flash-lite", # <3 -> "google/gemini-3-flash-preview", 
+            max_tokens=4096,  # Prevents OpenRouter from reserving the model's full max output
             # WEAK MODELS "openai/gpt-4o",  # "qwen/qwen3.5-flash-02-23", # "qwen/qwen2.5-vl-72b-instruct",
             messages=[
                 {
