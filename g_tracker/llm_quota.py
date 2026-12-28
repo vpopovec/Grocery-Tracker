@@ -25,7 +25,7 @@ def _today() -> date:
 def _limits(usage_kind: str) -> tuple[int, int]:
     if usage_kind == RECEIPT_SCAN:
         return (
-            int(current_app.config.get('LLM_SCANS_PER_USER_PER_DAY', 10)),
+            int(current_app.config.get('LLM_SCANS_PER_USER_PER_DAY', 20)),
             int(current_app.config.get('LLM_SCANS_GLOBAL_PER_DAY', 50)),
         )
     if usage_kind == INSIGHT_CHAT:
